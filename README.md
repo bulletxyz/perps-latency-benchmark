@@ -337,3 +337,20 @@ network floor" toggle to inspect the optional network-adjusted view.
 - Config rejected for transport: the venue does not support that
   transport/scenario pair in this tool.
 - Config rejected for risk: keep the order post-only while validating setup.
+
+## Live Dashboard & Bullet Developer Resources
+
+- [Live latency dashboard](https://www.bullet.xyz/benchmarks): public benchmark
+  results dashboard.
+- [HFT for Dummies](https://www.bullet.xyz/blog/hft-for-dummies): low-latency
+  Rust market maker series.
+- [Bullet `llms.txt`](https://www.bullet.xyz/llms.txt): machine-readable site
+  index.
+- [Trading API `llms.txt`](https://tradingapi.bullet.xyz/llms.txt) and
+  [OpenAPI spec](https://tradingapi.bullet.xyz/docs/rest/openapi.json): trading
+  API index and REST schema.
+- [Extra API `llms.txt`](https://api.mainnet.bullet.xyz/llms.txt): Extra API
+  and latency JSON endpoints.
+- [Historical data manifest](https://data.bullet.xyz/v1/manifest.json) and
+  [historical data docs](https://tradingapi.bullet.xyz/docs/historical-data.md):
+  archive manifest and format documentation.
